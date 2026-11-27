@@ -2,7 +2,7 @@
 
 ### 👋 Hi, ich bin Hien
 
-Ich studiere **Wirtschaftsinformatik** an der Hochschule Karlsruhe. Ich interessiere mich besonders für **KI-Agenten und Prozessautomatisierung** und baue Lösungen, die im Alltag spürbar Arbeit abnehmen. Dabei arbeite ich direkt mit **Kunden und Fachbereichen**: Anforderungen verstehen, Lösungen verständlich erklären, live vorführen.
+Ich studiere **Wirtschaftsinformatik** an der Hochschule Karlsruhe. Ich interessiere mich besonders für **KI-Agenten und Prozessautomatisierung** und baue Lösungen, die im Alltag spürbar Arbeit abnehmen. Dabei arbeite ich direkt mit **Kunden und Fachbereichen**: Anforderungen verstehen, Lösungen verständlich erklären, live vorführen. Was ich noch nicht kenne, ist für mich kein Hindernis: Die KI-Projekte unten habe ich mir in rund zwei Monaten selbst erarbeitet.
 
 ---
 
