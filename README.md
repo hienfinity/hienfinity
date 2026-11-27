@@ -11,7 +11,7 @@ Ich studiere **Wirtschaftsinformatik** an der Hochschule Karlsruhe. Mein Schwerp
 | | Projekt | Was es kann |
 |---|---|---|
 | 📞 | **KI-Telefonassistent** (Industriekunde) | Von Anforderungen bis Live-Demo verantwortet · Sprach-KI nimmt Mieteranrufe rund um die Uhr an und erstellt Tickets · n8n, PostgreSQL, Docker |
-| 🤖 | **Multi-Agenten-System** | Claude, Gemini und GPT arbeiten als Team, mit Datenschutz-Filter |
+| 🤖 | **Multi-Agenten-System** | Mehrere KI-Modelle teilen sich die Arbeit, mit Datenschutz-Filter für sensible Daten |
 | 🔌 | **Eigener MCP-Server** | KI baut Mac-Kurzbefehle, dazu Anbindung an Kalender und Erinnerungen |
 | 🎙️ | **Sprachassistent** | Freihändig per Weckwort, Spracherkennung, lokale Sprachausgabe (Kokoro) |
 | 🖥️ | **Linux-Heimserver** | KI-Agenten erstellen jeden Morgen Briefing und News · Docker, VPN |
